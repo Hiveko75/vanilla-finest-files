@@ -25,7 +25,9 @@ LlamaLad7 (MIT) and the licence texts of Iris.
 ## Edition page
 
 [docs/editions.html](docs/editions.html): a web page that explains the editions of Vanilla Finest and what "Standard save
-file, will load in vanilla Minecraft" means.
+file, will load in vanilla Minecraft" means. It is online at
+<https://hiveko75.github.io/modpack-files/editions.html>. The texts are in [docs/lang](docs/lang), one file per language, and
+the English text is also in the page itself: change both.
 
 ## AI disclosure
 
