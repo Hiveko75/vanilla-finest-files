@@ -22,6 +22,11 @@ the [Reflections](https://github.com/ronmamo/reflections) 0.10.2 library by ronm
 Each Iris & Oculus Additions jar also contains the [MixinExtras](https://github.com/LlamaLad7/MixinExtras) 0.5.5 library by
 LlamaLad7 (MIT) and the licence texts of Iris.
 
+## Edition page
+
+[docs/editions.html](docs/editions.html): a web page that explains the editions of Vanilla Finest and what "Standard save
+file, will load in vanilla Minecraft" means.
+
 ## AI disclosure
 
 [AI-DISCLOSURE.md](AI-DISCLOSURE.md): how Hiveko uses AI in his mods, resource packs and modpacks. It applies to all of
